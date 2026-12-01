@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iris AI | Flower Prediction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="cl-login04">
+
+    <section class="hero">
+        <a href="#" class="brand">✿ IRIS AI</a>
+
+        <p class="kicker">MACHINE LEARNING POWERED</p>
+
+        <h1 class="headline">
+            Discover the beauty of nature through AI.
+        </h1>
+
+        <p class="description">
+            Explore intelligent flower classification.
+            Enter your flower measurements and let our
+            machine learning model identify its species.
+        </p>
+
+        <ul class="chips">
+            <li>Random Forest</li>
+            <li>Scikit-learn</li>
+            <li>ML Powered</li>
+        </ul>
+    </section>
+
+    <section class="glass">
+
+        <h2 class="title">Flower Prediction</h2>
+        <p class="sub">
+            Enter the measurements below to identify your Iris flower.
+        </p>
+
+        <form id="predictionForm">
+
+            <div class="field">
+                <label for="sepal_length">Sepal Length (cm)</label>
+                <input class="input" type="number"
+                    id="sepal_length" step="any" min="0"
+                    placeholder="e.g. 5.1" required>
+            </div>
+
+            <div class="field">
+                <label for="sepal_width">Sepal Width (cm)</label>
+                <input class="input" type="number"
+                    id="sepal_width" step="any" min="0"
+                    placeholder="e.g. 3.5" required>
+            </div>
+
+            <div class="field">
+                <label for="petal_length">Petal Length (cm)</label>
+                <input class="input" type="number"
+                    id="petal_length" step="any" min="0"
+                    placeholder="e.g. 1.4" required>
+            </div>
+
+            <div class="field">
+                <label for="petal_width">Petal Width (cm)</label>
+                <input class="input" type="number"
+                    id="petal_width" step="any" min="0"
+                    placeholder="e.g. 0.2" required>
+            </div>
+
+            <button class="submit" type="submit">
+                Predict Flower <span>→</span>
+            </button>
+
+        </form>
+
+        <div id="result" class="result" aria-live="polite"></div>
+
+        <p class="demo">
+            Powered by Random Forest Classifier
+        </p>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

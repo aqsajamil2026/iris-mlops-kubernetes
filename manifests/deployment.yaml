@@ -1,0 +1,22 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mlops-app
+  namespace: mlops-project
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: mlops-app
+  template:
+    metadata:
+      labels:
+        app: mlops-app
+    spec:
+      containers:
+        - name: iris-ml-app
+          image: iris-ml-app:v3
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 5000

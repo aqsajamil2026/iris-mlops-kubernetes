@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+.env.*
+
+# IDE and OS
+.vscode/
+.DS_Store
+
+# Logs
+*.log
+
+# Terraform generated files
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Downloaded Kubernetes binaries
+infrastructure/minikube-linux-amd64
+infrastructure/kubectl
